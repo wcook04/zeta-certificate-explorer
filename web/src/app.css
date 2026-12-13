@@ -30,6 +30,12 @@ body { margin: 0; background: var(--ground); color: var(--ink); font-family: var
 .zx-pos { color: var(--pos); font-weight: 600; }
 .zx-neg { color: var(--neg); font-weight: 600; }
 
+/* ---- the family lockup: Will Cook's plait and name open his home page; after a short rule, this
+   site's mark and name open its front page (wcook04.github.io docs/family.md) ---------------- */
+.zx-bar { display: flex; align-items: center; min-height: 3.25rem; padding: 0 var(--gutter); border-bottom: 1px solid var(--rule); }
+.zx-bar a { color: var(--ink); text-decoration: none; }
+@media (max-width: 30em) { .zx-bar .fam-lockup__owner { display: none; } }
+
 /* ---- header: words on the left, every certificate on the right ------------------------- */
 .zx-head { display: grid; grid-template-columns: minmax(24rem, 38rem) minmax(0, 1fr); gap: var(--space-5) clamp(24px, 3vw, 64px); align-items: center; padding: var(--space-6) var(--gutter) var(--space-4); }
 .zx-kicker { margin: 0 0 var(--space-2); font-size: var(--fs-sm); color: var(--ink-3); }

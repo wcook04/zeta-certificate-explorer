@@ -104,6 +104,23 @@ export function App() {
   return (
     <div className="zx">
       <a className="zx-skip" href="#intervals">Skip to the intervals</a>
+      <div className="zx-bar">
+        <span className="fam-lockup">
+          <a className="fam-lockup__home" href="https://wcook04.github.io/" rel="author" aria-label="Will Cook, home page" title="All of Will Cook’s projects and videos">
+            <img src={`${import.meta.env.BASE_URL}plectis.svg`} alt="" width={26} height={26} />
+            <span className="fam-lockup__owner" translate="no">Will Cook</span>
+          </a>
+          <span className="fam-lockup__rule" aria-hidden="true" />
+          <a className="fam-lockup__site" href={import.meta.env.BASE_URL}>
+            <svg className="fam-mark" viewBox="0 0 32 32" aria-hidden="true">
+              <path d="M16 8 C12 5.5 7 5 3 6 V26 C7 25 12 25.5 16 28 C20 25.5 25 25 29 26 V6 C25 5 20 5.5 16 8 Z" fill="none" stroke="var(--ink)" strokeWidth="2" strokeLinejoin="round" />
+              <path d="M16 8 V28 M7 12 H12.5 M7 20 H12.5 M19.5 12 H25 M19.5 20 H25" fill="none" stroke="var(--ink)" strokeWidth="1.8" strokeLinecap="round" />
+              <path d="M7 16 H12.5 M19.5 16 H25" fill="none" stroke="var(--lit)" strokeWidth="2.6" strokeLinecap="round" />
+            </svg>
+            <span className="fam-lockup__name" translate="no">Zeta Certificate Explorer</span>
+          </a>
+        </span>
+      </div>
       <header className="zx-head">
         <div className="zx-intro">
           {manifest && <p className="zx-kicker">Finite-height verification up to {fmt(Number(manifest.verified_height))}</p>}

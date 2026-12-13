@@ -105,6 +105,7 @@ GitHub Pages.
     ├── public/
     │   ├── README.md             README copied into the deployed site
     │   ├── favicon.svg           Browser tab icon
+    │   ├── plectis.svg           Will Cook's plait, the header's link to his home page
     │   └── data/
     │       ├── catalogue.json    One record for each certificate
     │       ├── manifest.json     Provenance, counts and saved tree indices
